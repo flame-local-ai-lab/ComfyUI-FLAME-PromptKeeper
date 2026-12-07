@@ -5,7 +5,17 @@ A lightweight custom node for ComfyUI that saves dynamically generated prompts i
 **Generate. Save. Restore. Reuse.**
 
 [English](#english) | [日本語](#日本語)
+## Screenshots / 使用例
 
+**1. LLM-connected workflow / LLM接続時**
+
+![LLM-connected workflow](usage.png)
+
+**2. Restore and reuse without LLM / 復元・再利用時**
+
+![Restored prompt](restore.png)
+
+---
 ## English
 
 ### Why PromptKeeper?
