@@ -66,6 +66,11 @@ LLM / Prompt Generator → FLAME PromptKeeper → CLIP Text Encode
 
 Generate an image and save it as a PNG with workflow metadata enabled.
 
+> [!NOTE]
+> FLAME PromptKeeper is not a live preview node. Its text field is not automatically updated during image generation. The saved prompt appears when the workflow is restored from a generated PNG.
+>
+> To view the generated prompt during execution, use a separate preview node such as Preview Any.
+
 #### 2. Restore the prompt
 
 Drag the generated PNG onto the ComfyUI canvas to load its embedded workflow. The generated prompt will appear in PromptKeeper's `saved_prompt` text box.
@@ -169,6 +174,11 @@ LLM / プロンプト生成 → FLAME PromptKeeper → CLIP Text Encode
 ```
 
 ワークフローのメタデータを有効にした状態で、画像をPNG形式で保存します。
+
+> [!NOTE]
+> FLAME PromptKeeperはリアルタイムのプレビューノードではありません。画像生成時にテキスト欄が自動更新されることはなく、生成PNGからワークフローを復元した際に保存されたプロンプトが表示されます。
+>
+> 生成時にプロンプトを確認したい場合は、Preview Anyなどのプレビューノードを併用してください。
 
 #### 2. プロンプトを復元する
 
