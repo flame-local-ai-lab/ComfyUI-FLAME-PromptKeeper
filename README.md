@@ -34,10 +34,25 @@ FLAME PromptKeeper solves this by saving the prompt it receives into its own tex
 
 ### Installation
 
+#### Option 1: Git Clone (Recommended)
+
+Open a terminal in `ComfyUI/custom_nodes/` and run:
+
+```bash
+git clone https://github.com/flame-local-ai-lab/ComfyUI-FLAME-PromptKeeper.git
+```
+
+#### Option 2: Download ZIP
+
 1. On GitHub, select **Code → Download ZIP** and extract the archive.
-2. Place the extracted repository folder in `ComfyUI/custom_nodes/`. Ensure that `__init__.py` is directly inside that folder, not inside a second nested repository folder.
-3. Restart ComfyUI.
-4. Search for **FLAME PromptKeeper**, or find it under `FLAME/prompt`.
+2. Place the extracted repository folder in `ComfyUI/custom_nodes/`. Ensure that `__init__.py` is directly inside that folder.
+
+After installation:
+
+1. Restart ComfyUI.
+2. Search for **FLAME PromptKeeper**, or find it under `FLAME/prompt`.
+
+No additional Python dependencies are required.
 
 ### Usage
 
@@ -123,10 +138,25 @@ FLAME PromptKeeperは、生成されたプロンプトを自身のテキスト�
 
 ### インストール
 
+#### 方法1：Git Clone（推奨）
+
+`ComfyUI/custom_nodes/` ディレクトリでターミナルを開き、以下のコマンドを実行してください。
+
+```bash
+git clone https://github.com/flame-local-ai-lab/ComfyUI-FLAME-PromptKeeper.git
+```
+
+#### 方法2：ZIPダウンロード
+
 1. GitHubの **Code → Download ZIP** からダウンロードし、解凍します。
 2. 解凍したフォルダを `ComfyUI/custom_nodes/` に配置します。フォルダの直下に `__init__.py` があることを確認してください。
-3. ComfyUIを再起動します。
-4. ノード検索で **FLAME PromptKeeper** と入力するか、`FLAME/prompt` カテゴリから追加します。
+
+インストール後：
+
+1. ComfyUIを再起動します。
+2. ノード検索で **FLAME PromptKeeper** と入力するか、`FLAME/prompt` カテゴリから追加します。
+
+追加のPythonライブラリのインストールは不要です。
 
 ### 使い方
 
