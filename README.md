@@ -5,6 +5,9 @@ A lightweight custom node for ComfyUI that saves dynamically generated prompts i
 **Generate. Save. Restore. Reuse.**
 
 [English](#english) | [日本語](#日本語)
+
+[Official project page](https://flamelocalailab.com/en/development/399bb4cc77684c879a69e701b3512eb9/) | [公式サイトで見る](https://flamelocalailab.com/development/399bb4cc77684c879a69e701b3512eb9/)
+
 ## Screenshots / 使用例
 
 **1. LLM-connected workflow / LLM接続時**
@@ -238,6 +241,6 @@ MIT License
 
 ## Author
 
-FLAME LOCAL AI LAB
+[FLAME LOCAL AI LAB](https://flamelocalailab.com/en/)
 
 [note — FLAME LOCAL AI LAB](https://note.com/open_rue2443)
