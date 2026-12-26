@@ -1,0 +1,16 @@
+[project]
+name = "flame-promptkeeper"
+version = "1.0.0"
+description = "Save the final prompt in PNG metadata and the embedded ComfyUI workflow. Restore, edit, and reuse it without rerunning the LLM."
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/flame-local-ai-lab/ComfyUI-FLAME-PromptKeeper"
+Documentation = "https://github.com/flame-local-ai-lab/ComfyUI-FLAME-PromptKeeper#readme"
+Homepage = "https://flamelocalailab.com/en/"
+
+[tool.comfy]
+PublisherId = "flame-local-ai-lab"
+DisplayName = "FLAME PromptKeeper"
+Icon = "https://raw.githubusercontent.com/flame-local-ai-lab/ComfyUI-FLAME-PromptKeeper/main/icon.png"
