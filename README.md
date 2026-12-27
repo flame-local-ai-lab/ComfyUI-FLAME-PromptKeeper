@@ -8,6 +8,8 @@ A lightweight custom node for ComfyUI that saves dynamically generated prompts i
 
 [Official project page](https://flamelocalailab.com/en/development/399bb4cc77684c879a69e701b3512eb9/) | [公式サイトで見る](https://flamelocalailab.com/development/399bb4cc77684c879a69e701b3512eb9/)
 
+[Comfy Registry (English)](https://registry.comfy.org/nodes/flame-promptkeeper) | [Comfy Registry（日本語）](https://registry.comfy.org/ja/nodes/flame-promptkeeper)
+
 ## Screenshots / 使用例
 
 **1. LLM-connected workflow / LLM接続時**
@@ -37,7 +39,15 @@ FLAME PromptKeeper solves this by saving the prompt it receives into its own tex
 
 ### Installation
 
-#### Option 1: Git Clone (Recommended)
+Choose **one** of the three methods below. If you installed PromptKeeper using Git or a ZIP file, you don't need to reinstall it through ComfyUI Manager.
+
+#### Option 1: ComfyUI Manager (Recommended)
+
+1. Open ComfyUI Manager and search for `PromptKeeper` in the custom node list.
+2. Look for **FLAME PromptKeeper** by **FLAME LOCAL AI LAB** with the orange flame icon.
+3. Click **Install**. If prompted to choose a version, select the latest stable release.
+
+#### Option 2: Git Clone
 
 Open a terminal in `ComfyUI/custom_nodes/` and run:
 
@@ -45,12 +55,12 @@ Open a terminal in `ComfyUI/custom_nodes/` and run:
 git clone https://github.com/flame-local-ai-lab/ComfyUI-FLAME-PromptKeeper.git
 ```
 
-#### Option 2: Download ZIP
+#### Option 3: Download ZIP
 
 1. On GitHub, select **Code → Download ZIP** and extract the archive.
 2. Place the extracted repository folder in `ComfyUI/custom_nodes/`. Ensure that `__init__.py` is directly inside that folder.
 
-After installation:
+#### After installation (all methods)
 
 1. Restart ComfyUI.
 2. Search for **FLAME PromptKeeper**, or find it under `FLAME/prompt`.
@@ -146,7 +156,15 @@ FLAME PromptKeeperは、生成されたプロンプトを自身のテキスト�
 
 ### インストール
 
-#### 方法1：Git Clone（推奨）
+以下の方法から **1つだけ** 選んでください。すでにGit CloneやZIPで導入している場合は、ComfyUI Managerから再インストールする必要はありません。
+
+#### 方法1：ComfyUI Manager（推奨）
+
+1. ComfyUIのカスタムノードマネージャーを開き、「すべての拡張機能」で `PromptKeeper` と検索します。
+2. 作者名が **FLAME LOCAL AI LAB** の **FLAME PromptKeeper** を探します。オレンジ色の炎のアイコンが目印です。
+3. **「インストール」** をクリックします。バージョンの選択を求められたら、最新の安定版を選んでください。
+
+#### 方法2：Git Clone
 
 `ComfyUI/custom_nodes/` ディレクトリでターミナルを開き、以下のコマンドを実行してください。
 
@@ -154,12 +172,12 @@ FLAME PromptKeeperは、生成されたプロンプトを自身のテキスト�
 git clone https://github.com/flame-local-ai-lab/ComfyUI-FLAME-PromptKeeper.git
 ```
 
-#### 方法2：ZIPダウンロード
+#### 方法3：ZIPダウンロード
 
 1. GitHubの **Code → Download ZIP** からダウンロードし、解凍します。
 2. 解凍したフォルダを `ComfyUI/custom_nodes/` に配置します。フォルダの直下に `__init__.py` があることを確認してください。
 
-インストール後：
+#### インストール後の手順（共通）
 
 1. ComfyUIを再起動します。
 2. ノード検索で **FLAME PromptKeeper** と入力するか、`FLAME/prompt` カテゴリから追加します。
